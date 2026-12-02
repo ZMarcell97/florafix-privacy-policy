@@ -1,5 +1,5 @@
 # Privacy Policy for FloraFix
-**Last updated:** November 28, 2026
+**Last updated:** December 02, 2026
 
 **Data Controller:** Marcell Zanathy  
 **Contact:** florafix.support@gmail.com
@@ -21,7 +21,9 @@ To provide cloud synchronization, species identification, and personalized plant
 We do not sell your personal data or share it with advertisers. To operate the app, we rely on the following trusted service providers acting as data processors:
 
 * **Google Firebase (Google Ireland Limited / Google LLC):** Used for user authentication (Firebase Authentication) and secure cloud storage of your user profile and saved FloraDex entries (Cloud Firestore / Firebase Storage).
-* **Google Gemini API (Google LLC):** Selected plant images and optional user notes are transmitted securely over HTTPS to the Google Gemini API solely to generate real-time species identification (Tour Mode) and plant health diagnostic results. For further details, please review the Google Privacy Policy.
+* **Google Gemini API (Google LLC):** Selected plant images, environmental context (indoor/outdoor), and optional user notes are transmitted securely over HTTPS to the Google Gemini API (under Paid Services data processing terms) solely to generate real-time species identification (Tour Mode) and plant health diagnostic results. For further details, please review the Google Privacy Policy.
+* **Wikipedia / Wikimedia Commons:** To display reference thumbnails for identified species, the app queries the public Wikipedia/Wikimedia Commons API using only the scientific (Latin) species name. No personal data or user identifiers are sent; however, the client's IP address is visible to Wikimedia servers as part of a standard HTTPS request. Reference images are licensed under Creative Commons (CC BY / CC BY-SA) or Public Domain, with clickable source and license attribution provided in the app.
+* **Anonymous AI Quality Reports (GDPR Art. 6(1)(f) – Legitimate Interest):** If you submit an in-app report regarding an inaccurate AI result, only the plant species name, error category, and timestamp are stored in Firebase Firestore (without personal identifiers) for up to 90 days to improve diagnostic safety.
 
 **International Data Transfers:** Where personal data is processed by Google LLC in the United States, transfers are safeguarded under the EU–U.S. Data Privacy Framework (DPF) and Standard Contractual Clauses approved by the European Commission.
 
@@ -29,10 +31,10 @@ We do not sell your personal data or share it with advertisers. To operate the a
 Your account information and saved FloraDex records are retained only for as long as your account remains active. Temporary images submitted for analysis that are not saved to your FloraDex are processed in real time and are not permanently retained on our servers.
 
 ### 5. Children's Privacy
-FloraFix is intended for users aged 16 and older. We do not knowingly collect personal data from children under 16. If you believe a minor has provided personal data, please contact us for immediate deletion.
+FloraFix is intended for users aged 18 and older. We do not knowingly collect personal data from children under 18. If you believe a minor has provided personal data, please contact us for immediate deletion.
 
 ### 6. User Rights and Account Deletion
-Under the GDPR, you have the right to request access to, rectification of, or erasure of your personal data, as well as the right to data portability and restriction of processing.
+Under the GDPR, you have the right to request access to, rectification of, or erasure of your personal data, as well as the right to data portability, restriction of processing, the right to object to processing based on legitimate interests, and the right to withdraw your consent at any time (without affecting the lawfulness of processing based on consent before its withdrawal).
 
 * **Individual Entry & Reminder Deletion:** You can disable any watering reminder or delete individual saved plants directly inside the FloraDex screen at any time, which also removes the associated scheduled local notification from your device.
 * **In-App Account Deletion (Immediate):** You can permanently delete your account and all associated cloud data (saved plants, images, watering schedules, and user profile) at any time directly inside the app by tapping `"Fiók törlése"` (Delete Account) at the bottom of the main screen.
@@ -46,8 +48,13 @@ We may update this Privacy Policy from time to time to reflect app updates or le
 
 ---
 
+### 8. Terms of Use & Limitation of Liability
+FloraFix is provided strictly for hobby and educational plant care purposes to users aged 18 and older. You must not use the application to determine whether any plant is safe for human or animal consumption, medicinal use, or dietary purposes. While we strive for accuracy, AI-generated identifications and toxicity indicators may be incorrect or incomplete. To the fullest extent permitted by applicable law, the developer excludes liability for any indirect or consequential damages arising from reliance on the app's output (without limiting liability where exclusion is prohibited by statutory law, such as intentional harm or injury to life, body, or health).
+
+---
+
 # Adatvédelmi Nyilatkozat a FloraFix Alkalmazáshoz
-**Utolsó frissítés:** 2026. november 28.
+**Utolsó frissítés:** 2026. december 02.
 
 **Adatkezelő:** Zanathy Marcell  
 **Kapcsolat:** florafix.support@gmail.com
@@ -69,7 +76,9 @@ A felhőalapú mentés, a fajhatározás és a személyre szabott növényápol�
 Személyes adataidat nem értékesítjük, és nem adjuk át hirdetőknek. Az alkalmazás működtetéséhez az alábbi adatfeldolgozókat vesszük igénybe:
 
 * **Google Firebase (Google Ireland Limited / Google LLC):** A felhasználói hitelesítéshez (Firebase Authentication), valamint a profilod és a mentett FloraDex növényeid biztonságos felhőalapú tárolásához (Cloud Firestore / Firebase Storage).
-* **Google Gemini API (Google LLC):** A kiválasztott növényfotókat és az opcionális szöveges megjegyzéseket titkosított (HTTPS) kapcsolaton keresztül továbbítjuk a Google Gemini API felé, kizárólag a valós idejű fajhatározási (Túra mód) és diagnosztikai eredmény előállítása céljából. További részletek a Google Adatvédelmi Irányelveiben találhatók.
+* **Google Gemini API (Google LLC):** A kiválasztott növényfotókat, a környezeti kontextust (beltéri/kültéri elhelyezés) és az opcionális szöveges megjegyzéseket titkosított (HTTPS) kapcsolaton keresztül továbbítjuk a Google Gemini API felé (Paid Services adatfeldolgozói feltételek mellett), kizárólag a valós idejű fajhatározási (Túra mód) és diagnosztikai eredmény előállítása céljából. További részletek a Google Adatvédelmi Irányelveiben találhatók.
+* **Wikipédia / Wikimedia Commons:** Az azonosított fajok referenciaképeinek megjelenítéséhez az alkalmazás a nyilvános Wikipedia/Wikimedia Commons API-t kérdezi le, kizárólag a növény tudományos (latin) fajnevének megadásával. Személyes adat vagy felhasználói azonosító nem kerül továbbításra, de a szokásos HTTPS-kérés részeként a kliens IP-címe látható a Wikimedia szerverei számára. A képek Creative Commons (CC BY / CC BY-SA) vagy közkincs licenc alatt állnak, kattintható forrás- és licencmegjelöléssel.
+* **Anonim AI-hibajelentések (GDPR 6. cikk (1) f) pont – Jogos érdek):** Amennyiben az alkalmazáson belül jelzel egy hibás AI-elemzést, kizárólag a fajnév, a hiba típusa és az időbélyeg kerül mentésre a Firebase Firestore adatbázisba (személyes azonosítók nélkül), legfeljebb 90 napig a rendszer biztonságának javítása érdekében.
 
 **Nemzetközi adattovábbítás:** Amennyiben a Google LLC az Egyesült Államokban végez adatfeldolgozást, az adattovábbítás jogszerűségét az EU–USA Adatvédelmi Keretrendszer (Data Privacy Framework) és az Európai Bizottság által jóváhagyott általános szerződési feltételek biztosítják.
 
@@ -77,10 +86,10 @@ Személyes adataidat nem értékesítjük, és nem adjuk át hirdetőknek. Az al
 A fiókadataidat és a mentett FloraDex bejegyzéseidet kizárólag addig őrizzük meg, amíg a felhasználói fiókod aktív. A FloraDexbe el nem mentett elemzési képek feldolgozása valós időben történik, azokat szervereinken nem tároljuk tartósan.
 
 ### 5. Gyermekek adatvédelme
-A FloraFix 16 éven felüli felhasználók számára készült. Tudatosan nem gyűjtünk személyes adatokat 16 éven aluli gyermekektől. Amennyiben tudomásunkra jut, hogy 16 éven aluli személy adott meg adatokat, azokat haladéktalanul töröljük.
+A FloraFix 18 éven felüli felhasználók számára készült. Tudatosan nem gyűjtünk személyes adatokat 18 éven aluli gyermekektől. Amennyiben tudomásunkra jut, hogy 18 éven aluli személy adott meg adatokat, azokat haladéktalanul töröljük.
 
 ### 6. Az érintettek jogai és a fiók törlése
-A GDPR alapján jogosult vagy tájékoztatást kérni a kezelt adataidról, kérheted azok helyesbítését, törlését, az adatkezelés korlátozását, valamint élhetsz az adathordozhatóság jogával.
+A GDPR alapján jogosult vagy tájékoztatást kérni a kezelt adataidról, kérheted azok helyesbítését, törlését, az adatkezelés korlátozását, élhetsz az adathordozhatóság és a jogos érdeken alapuló adatkezelés elleni tiltakozás jogával, valamint hozzájárulásodat bármikor visszavonhatod (amely nem érinti a visszavonás előtti adatkezelés jogszerűségét).
 
 * **Egyedi bejegyzések és emlékeztetők törlése:** A FloraDex felületén bármikor kikapcsolhatod egy növény locsolási emlékeztetőjét, vagy törölheted az egyes mentett növényeket, amivel a kapcsolódó helyi értesítés is törlődik a készülékedről.
 * **Fiók törlése az alkalmazáson belül (azonnali):** Fiókodat és minden hozzá tartozó felhőalapú adatot (mentett növények, képek, locsolási ütemezések, felhasználói profil) bármikor véglegesen törölhetsz az alkalmazás főoldalának alján található „Fiók törlése” gombbal.
@@ -91,3 +100,8 @@ A GDPR alapján jogosult vagy tájékoztatást kérni a kezelt adataidról, kér
 Fenntartjuk a jogot jelen tájékoztató frissítésére az alkalmazás fejlesztéseinek vagy a jogszabályi változásoknak megfelelően. A módosításokat ezen az oldalon tesszük közzé.
 
 **AI felelősségkorlátozás:** A növényazonosítási és diagnosztikai eredmények mesterséges intelligencia által generált, kizárólag tájékoztató jellegű információk, és nem minősülnek szakmai botanikai, növényvédelmi vagy állatorvosi tanácsadásnak.
+
+---
+
+### 8. Felhasználási Feltételek és Felelősségkorlátozás
+A FloraFix kizárólag hobbi és tájékoztató jellegű növényápolási célokra, 18 éven felüli felhasználók számára készült. Tilos az alkalmazást arra használni, hogy megállapítsd egy növény emberi vagy állati fogyasztásra, étkezési vagy gyógyászati célra való alkalmasságát. Bár törekszünk a pontosságra, az AI által készített fajazonosítás és toxicitási jelzés téves vagy hiányos lehet. A hatályos jogszabályok által megengedett legteljesebb mértékben a fejlesztő kizárja a felelősségét az alkalmazás eredményeire alapozott döntésekből eredő károkért (a felelősségkorlátozás nem érinti a Ptk. 6:152. § szerinti, törvényileg ki nem zárható felelősségi eseteket).
