@@ -1,5 +1,5 @@
 # Privacy Policy for FloraFix
-**Last updated:** December 02, 2026
+**Last updated:** December 04, 2026
 
 **Data Controller:** Marcell Zanathy  
 **Contact:** florafix.support@gmail.com
@@ -55,7 +55,7 @@ FloraFix is provided strictly for hobby and educational plant care purposes to u
 ---
 
 # Adatvédelmi Nyilatkozat a FloraFix Alkalmazáshoz
-**Utolsó frissítés:** 2026. december 02.
+**Utolsó frissítés:** 2026. december 04.
 
 **Adatkezelő:** Zanathy Marcell  
 **Kapcsolat:** florafix.support@gmail.com
